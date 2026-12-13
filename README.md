@@ -1,4 +1,4 @@
-![Lógica de Programação em Portugol com VisuAlg 3.0](./assets/logica.webp)
+![Lógica de Programação em Portugol com VisuAlg 3.0](./assets/logica-olhar.webp)
 
 Aqui reuni os **88 algoritmos** que escrevi durante o [curso de Algoritmos](https://www.cursoemvideo.com/curso/curso-de-algoritmo/) do professor Gustavo Guanabara, do Curso em Vídeo, e nas minhas práticas por conta própria. Comecei com os primeiros comandos em Portugol e avancei até vetores e matrizes.
 
