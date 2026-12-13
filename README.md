@@ -1,131 +1,49 @@
-# 📚 Algoritmo — Curso em Vídeo
+![Lógica de Programação em Portugol com VisuAlg 3.0](./assets/logica.webp)
 
-> Repositório de estudos do curso de Algoritmos do professor Gustavo Guanabara — [Curso em Vídeo](https://www.cursoemvideo.com/curso/curso-de-algoritmo/)
+Aqui reuni os **88 algoritmos** que escrevi durante o [curso de Algoritmos](https://www.cursoemvideo.com/curso/curso-de-algoritmo/) do professor Gustavo Guanabara, do Curso em Vídeo, e nas minhas práticas por conta própria. Comecei com os primeiros comandos em Portugol e avancei até vetores e matrizes.
 
-![Status](https://img.shields.io/badge/Status-Concluído-green)
-![Linguagem](https://img.shields.io/badge/Linguagem-Portugol%20%2F%20VisuAlg-blue)
-![Início](https://img.shields.io/badge/Início-27.03.2026-lightgrey)
-![Fim](https://img.shields.io/badge/Fim-12.05.2026-lightgrey)
+**Curso concluído** · 27 de março a 12 de maio de 2026
 
----
+[Aulas](#aulas) · [Projetos de prática](#projetos-de-prática) · [Como executar](#como-executar)
 
-## 👨‍💻 Sobre o Repositório
+## Aulas
 
-Aqui estão todas as aulas e exercícios que desenvolvi durante o curso de Algoritmos do Curso em Vídeo. Na pasta **testes** estão os projetos criados por mim sem ajuda externa, apenas com os conhecimentos adquiridos ao longo do curso.
+Clique no número para abrir a pasta da aula ou no exercício para ler o código.
 
-Sou novo na área e estou em constante evolução — feedbacks e sugestões são bem-vindos! 🚀
+| Aula | Tema | Exercício |
+| :--: | :--- | :--- |
+| [01](./01/) | Primeiros comandos | [Primeiro algoritmo](./01/PRIMEIRO%20ALGORITMO.ALG) |
+| [02](./02/) | Variáveis e operações aritméticas | [Cálculo da média](./02/M%C3%A9dia.ALG) |
+| [03](./03/) | Operadores relacionais e lógicos | [Triângulos](./03/TRIANGULOS.ALG) |
+| [04](./04/) | Cálculos e conversões | [Conversão de temperatura](./04/ALGORITMO%20DE%20TEMPERATURA.ALG) |
+| [05](./05/) | Condições simples e compostas | [Cálculo do IMC](./05/CALCULANDO%20IMC.ALG) |
+| [06](./06/) | Condições aninhadas e `escolha` | [Placar de jogo](./06/PROJETO%20DE%20PLACAR%20%28ESCOLHA%20E%20ANINHADA%29%20.ALG) |
+| [07](./07/) | Repetição com `enquanto` | [Contador inteligente](./07/PROJETO%20CONTADOR%20INTELIGENTE.ALG) |
+| [08](./08/) | Repetição com `repita` | [Fatorial com repetição](./08/ESTRUTURA%20DE%20REPETI%C3%87%C3%83O04%20%28REPITA%29.ALG) |
+| [09](./09/) | Repetição com `para` | [Contagem com variável de controle](./09/ESTRUTURA%20DE%20REPETI%C3%87%C3%83O01%20%28PARA%29.ALG) |
+| [10](./10/) | Procedimentos e escopo | [Passagem por referência](./10/PASSAGEM%20DE%20PAR%C3%82METROS%20%28POR%20REFERENCIA%29.ALG) |
+| [11](./11/) | Funções e valores de retorno | [Fatorial com função](./11/FUN%C3%87%C3%95ES03.ALG) |
+| [12](./12/) | Vetores | [Contagem de números pares](./12/VETORES02.ALG) |
+| [13](./13/) | Matrizes | [Leitura e exibição de uma matriz](./13/MATRIZES.ALG) |
 
----
+Para comparar duas soluções para o mesmo problema, abra os exemplos de **fatorial** das aulas 08 e 11. Observe onde o cálculo acontece e como o programa usa o resultado em cada versão.
 
-## 🗂️ Estrutura do Repositório
+## Projetos de prática
 
-```
-📁 Algoritmo
-├── 📁 01  — Introdução e primeiros passos
-├── 📁 02  — Tipos de dados e variáveis
-├── 📁 03  — Operadores aritméticos
-├── 📁 04  — Operadores relacionais e lógicos
-├── 📁 05  — Estruturas condicionais (se/senao)
-├── 📁 06  — Estrutura escolha/caso
-├── 📁 07  — Estruturas de repetição (enquanto/repita)
-├── 📁 08  — Estrutura de repetição (para)
-├── 📁 09  — Procedimentos
-├── 📁 10  — Funções
-├── 📁 11  — Vetores
-├── 📁 12  — Matrizes
-├── 📁 13  — Exercícios avançados
-└── 📁 testes — Projetos autorais
-```
+- [Medidor de pisos](./testes/MEDIDOR%20DE%20PISOS%28PROJETO%29.ALG) · Cálculo a partir das dimensões de uma área.
+- [Cafeteria](./testes/PROJETO%20CAFETERIA.ALG) · Simulação de atendimento com um cardápio.
+- [Competição de natação](./testes/PROJETO%20COMPETI%C3%87%C3%83O%20%28NADADOR%29.ALG) · Classificação de nadadores por idade.
 
----
+A pasta [testes](./testes/) também reúne 18 experimentos numerados de 00 a 17. A versão mais recente do [sistema bancário](https://github.com/GHOSTEDR/projetos-portugol/tree/main/SistemaBancario) fica no repositório de projetos em Portugol.
 
-## 🧠 O que Aprendi
+## Como executar
 
-### 📌 Fundamentos
-- O que é um algoritmo e como pensar de forma lógica
-- Tipos de dados: inteiro, real, caractere e lógico
-- Declaração e uso de variáveis e constantes
-- Entrada e saída de dados com `leia` e `escreva`
+1. Baixe o repositório em **Code → Download ZIP** e extraia a pasta.
+2. No **VisuAlg 3.0**, abra o arquivo `.ALG` do exercício escolhido.
+3. Pressione **F9** e informe os valores solicitados no console.
 
-### 📌 Operadores
-- Operadores aritméticos: `+`, `-`, `*`, `/`, `div`, `mod`
-- Operadores relacionais: `>`, `<`, `>=`, `<=`, `=`, `<>`
-- Operadores lógicos: `e`, `ou`, `nao`
-
-### 📌 Estruturas de Decisão
-- Estrutura `se/senao` para decisões simples e compostas
-- Estrutura `escolha/caso` para múltiplas opções
-- Aninhamento de condicionais
-
-### 📌 Estruturas de Repetição
-- `enquanto` — repete enquanto uma condição for verdadeira
-- `repita/ate` — repete até uma condição ser verdadeira
-- `para` — repete um número determinado de vezes
-- Uso de contadores e acumuladores
-
-### 📌 Modularização
-- Criação e uso de **procedimentos**
-- Criação e uso de **funções** com retorno de valores
-- Passagem de parâmetros por valor e referência
-
-### 📌 Estruturas de Dados
-- **Vetores** — armazenamento de múltiplos valores em uma dimensão
-- **Vetores paralelos** — relacionar dados de diferentes vetores pelo índice
-- **Matrizes** — armazenamento em duas dimensões (linhas e colunas)
-- Percorrer, buscar e manipular dados em vetores e matrizes
+Para um primeiro teste, abra o fatorial da aula 08 e digite `5`. O resultado esperado é `120`.
 
 ---
 
-## 🏆 Projeto de Portfólio
-
-Como projeto final, desenvolvi um **Sistema Bancário completo** em Portugol/VisuAlg aplicando todos os conceitos aprendidos no curso.
-
-**Funcionalidades:**
-- Cadastro de clientes com nome, CPF e senha
-- Login com autenticação por senha
-- Depósito, saque e transferência entre contas
-- Extrato de operações por sessão
-- Relatório geral com maior saldo, menor saldo e média
-
-👉 [Ver projeto do Sistema Bancário](./testes/)
-
----
-
-## 🛠️ Tecnologia Utilizada
-
-| Ferramenta | Descrição |
-|---|---|
-| **VisuAlg 3.0** | Ambiente de desenvolvimento para Portugol |
-| **Portugol** | Linguagem de pseudocódigo em português |
-| **GitHub** | Versionamento e portfólio |
-
----
-
-## ▶️ Como Executar os Arquivos
-
-1. Baixe e instale o **VisuAlg** — [visualg3.com.br](http://visualg3.com.br/)
-2. Clone este repositório ou baixe o arquivo `.alg` desejado
-3. Abra o VisuAlg
-4. Clique em **Arquivo → Abrir** e selecione o arquivo
-5. Pressione **F9** para executar
-
----
-
-## 📖 Sobre o Curso
-
-**Curso:** Curso de Algoritmos  
-**Professor:** Gustavo Guanabara  
-**Plataforma:** [Curso em Vídeo](https://www.cursoemvideo.com/curso/curso-de-algoritmo/)  
-**Duração do meu estudo:** 27/03/2026 até 12/05/2026
-
----
-
-## 👨‍💻 Autor
-
-**Guilherme Costa Ferreira — 3M**
-
-Sou iniciante na área de programação e este repositório representa minha jornada de aprendizado em lógica de programação. Feedbacks são sempre bem-vindos!
-
----
-
-> *"Todo especialista já foi um dia um iniciante."*
+Guilherme Costa Ferreira · [GHOSTEDR](https://github.com/GHOSTEDR) · [Licença](./LICENSE)
